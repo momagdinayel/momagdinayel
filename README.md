@@ -6,9 +6,6 @@
 
 <!-- SOCIALS:START -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iI2ZmZiIvPjx0ZXh0IHg9IjEyIiB5PSIxOC41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiMwQTY2QzIiPmluPC90ZXh0Pjwvc3ZnPgo%3D)](https://www.linkedin.com/in/nayelmo)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/nayelmo1)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/NayelMo1/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nayelmo1)
 [![Test Automation University](https://img.shields.io/badge/Test%20Automation%20University-0E3A5B?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDMgMSA5bDExIDYgOS00LjlWMTdoMlY5TDEyIDN6bS02IDkuMlYxNmMwIDEuNyAyLjcgMyA2IDNzNi0xLjMgNi0zdi0zLjhsLTYgMy4zLTYtMy4zeiIvPjwvc3ZnPgo%3D)](https://testautomationu.applitools.com/me.html#momagdinayel)
 [![Email](https://img.shields.io/badge/Email-555555?style=for-the-badge&logo=gmail&logoColor=white)](mailto:momagdinayel@gmail.com)
 [![ISTQB CTFL v4](https://img.shields.io/badge/ISTQB%20CTFL%20v4-1F6F5C?style=for-the-badge)](https://scr.istqb.org/?name=Mohamed+Nayel&number=260826047)
