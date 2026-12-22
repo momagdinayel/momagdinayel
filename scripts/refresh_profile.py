@@ -7,13 +7,17 @@ working. Repos that were deleted, made private or archived are skipped.
 
 RECENT block: the most recently updated public repositories.
 
+SOCIALS block: badge row built from socials.json.
+
 Needs the `gh` CLI and GH_TOKEN. Rewrites README.md only if a table changed.
 """
+import base64
 import json
 import pathlib
 import re
 import subprocess
 import sys
+from urllib.parse import quote
 from datetime import datetime, timezone
 
 OWNER = "momagdinayel"
@@ -26,6 +30,23 @@ def gh(path):
     if r.returncode != 0:
         return None
     return json.loads(r.stdout)
+
+
+def socials_row():
+    """Badge row from socials.json. Icons come from shields.io (`logo`) or
+    from a local SVG file (`icon_file`) for sites shields.io does not carry."""
+    items = json.loads((ROOT / "socials.json").read_text(encoding="utf-8"))
+    out = []
+    for it in items:
+        label = quote(it["label"].replace("-", "--").replace("_", "__"), safe="")
+        url = f"https://img.shields.io/badge/{label}-{it['color']}?style=for-the-badge"
+        if it.get("icon_file"):
+            svg = (ROOT / it["icon_file"]).read_bytes()
+            url += "&logo=" + quote("data:image/svg+xml;base64," + base64.b64encode(svg).decode(), safe="")
+        elif it.get("logo"):
+            url += f"&logo={quote(it['logo'], safe='')}&logoColor=white"
+        out.append(f"[![{it['label']}]({url})]({it['url']})")
+    return "\n".join(out)
 
 
 def esc(text):
@@ -80,6 +101,7 @@ def replace_block(text, name, table, footer=""):
 def main():
     text = README.read_text(encoding="utf-8")
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    text = replace_block(text, "SOCIALS", socials_row())
     text = replace_block(text, "PROJECTS", projects_table())
     text = replace_block(text, "RECENT", recent_table(), f"_Last refreshed: {today}_")
     README.write_text(text, encoding="utf-8")

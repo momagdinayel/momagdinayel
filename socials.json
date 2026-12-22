@@ -1,0 +1,7 @@
+[
+  {"label": "LinkedIn", "color": "0A66C2", "icon_file": "assets/icons/linkedin.svg", "url": "https://www.linkedin.com/in/nayelmo"},
+  {"label": "X", "color": "000000", "logo": "x", "url": "https://x.com/nayelmo1"},
+  {"label": "Test Automation University", "color": "0E3A5B", "icon_file": "assets/icons/tau.svg", "url": "https://testautomationu.applitools.com/me.html#momagdinayel"},
+  {"label": "Email", "color": "555555", "logo": "gmail", "url": "mailto:momagdinayel@gmail.com"},
+  {"label": "ISTQB CTFL v4", "color": "1F6F5C", "logo": "", "url": "https://scr.istqb.org/?name=Mohamed+Nayel&number=260826047"}
+]
