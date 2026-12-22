@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F3D2E,100:1F6F5C&height=180&section=header&text=Mohamed%20Nayel&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Senior%20QA%20Automation%20Engineer%20(SDET)&descAlignY=60&descAlign=50" width="100%" alt="Mohamed Nayel, Senior QA Automation Engineer (SDET)">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F3D2E,100:1F6F5C&height=180&section=header&text=Mohamed%20Nayel&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Test%20Automation%20%C2%B7%20SDET%20%C2%B7%20AI-Driven%20Quality%20Engineering&descAlignY=60&descAlign=50" width="100%" alt="Mohamed Nayel, Test Automation and AI-Driven Quality Engineering">
 
-### I test data, APIs, SAP and web apps, and I use AI agents to make that work faster.
+### Test automation engineer building AI-driven quality engineering across API, web, mobile, SAP and data platforms.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/momagdinayel)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nayelmo)
 [![Email](https://img.shields.io/badge/Email-555555?style=for-the-badge&logo=gmail&logoColor=white)](mailto:momagdinayel@gmail.com)
-[![ISTQB](https://img.shields.io/badge/ISTQB-CTFL%20v4.0-1F6F5C?style=for-the-badge)](https://estb.org.eg/English/Pages/default.aspx)
+[![ISTQB](https://img.shields.io/badge/ISTQB-CTFL%20v4.0-1F6F5C?style=for-the-badge)](https://scr.istqb.org/?name=Mohamed+Nayel&number=260826047)
 
 </div>
 
@@ -14,9 +14,16 @@
 
 ## About
 
-Senior QA Automation Engineer (SDET) based in Cairo, Egypt, with 5+ years of experience testing web, mobile, API, SAP and data-intensive systems. I build automation frameworks, validate large data migrations, and lead a small QA team. My focus is API, web, mobile and data testing, with AI-driven test automation.
+Senior test automation engineer (SDET) who designs and ships automation frameworks for API, web, mobile, SAP and data-intensive systems, and who leads a small QA team.
 
-I use AI agents, agent skills and MCP servers in daily QA work. Tasks that used to take about 3 days now take 2 hours or less.
+What sets my work apart is the **professional use of AI in quality engineering**. I use AI agents, agent skills and MCP servers (Claude Code, OpenAI Codex, Playwright MCP) as part of a disciplined engineering workflow: they draft and review test designs, generate and repair automation, analyse failures and reconcile data, while I own the standards, the validation and the result. Work that used to take about 3 days now takes 2 hours or less, with the same review rigor.
+
+## AI-driven quality engineering
+
+- **Agentic test automation:** multi-agent workflows that plan, write, run and review tests, with human review gates.
+- **MCP and agent skills:** reusable skills and MCP servers for browser, API and data tasks, so results are repeatable instead of one-off prompts.
+- **AI-assisted debugging:** log and failure triage, flaky-test diagnosis and root-cause analysis in minutes.
+- **Responsible use:** no client or production data goes into prompts, every AI-generated change is reviewed and verified by running it.
 
 ## Stack
 
@@ -63,21 +70,35 @@ I use AI agents, agent skills and MCP servers in daily QA work. Tasks that used 
 - At Dsquares, cut mobile test execution time by 40% and raised test coverage by 25%.
 - Lead and mentor a team of 2 QA engineers.
 
-**Projects:** [E-Commerce Automation](https://github.com/momagdinayel/FWD_E-Commerce-Automation_Project) (Selenium, Cucumber, Page Object Model, Maven) · [Sales Invoice Generator](https://github.com/momagdinayel/FWD_Sales-Invoice_Project) (Java desktop app) · [API Automation](https://github.com/momagdinayel/FWD_API-Automation_Project) (Postman and newman) · [Orange HRM Cucumber suite](https://github.com/momagdinayel/FlairsTechTask) (Selenium, Allure, GitHub Actions)
 
 ## Certifications
 
-- ISTQB Certified Tester Foundation Level (CTFL v4.0), ESTB (Sep 2026)
+- ISTQB Certified Tester Foundation Level (CTFL v4.0), ESTB (Sep 2026) · [verify my certificate](https://scr.istqb.org/?name=Mohamed+Nayel&number=260826047)
 - IBM Quality Engineering Foundations, IBM Quality in Practice (2026)
 - IBM Generative & Agentic AI Foundation (2025)
 - Microsoft Gen AI, Copilot Mega Event (2025)
-- Udemy: The Complete Software Testing Bootcamp (2022, 2023), Postman API Testing from Scratch (2023), API Crash Course (2023), OWASP Top 10 Web Application Security (2023), Security Awareness Training (2023)
-- Udacity: Back-end Testing (2022), Front-end Testing (2022)
+- Udemy: [The Complete Software Testing Bootcamp](https://www.udemy.com/certificate/UC-5ca78555-df60-46f5-bcd4-708d7b242901/) (2023), [Postman API Testing from Scratch](https://www.udemy.com/certificate/UC-81a1318b-f5a0-42f2-a5f2-4c0f39273fe8/) (2023), [API Crash Course](https://www.udemy.com/certificate/UC-c8889925-a402-4464-83c4-41693e06edc1/) (2023), [OWASP Top 10 Web Application Security](https://www.udemy.com/certificate/UC-42fd5ddc-89bf-44f0-b947-3d3ef409dd1e/) (2023), [Security Awareness Training](https://www.udemy.com/certificate/UC-4df81b27-43de-443c-80c7-b538bad1247f/) (2023)
+- Udacity: [Back-end Testing](https://confirm.udacity.com/TCSUD2VK) (2022), [Front-end Testing](https://confirm.udacity.com/XRNKEQKL) (2022)
 
 ## Education
 
 Bachelor's in Information Systems, Benha University (2016–2020).
 Udacity / MCIT: Back-end & Mobile Testing Nanodegree (Advanced) and Front-end & Performance Testing Nanodegree (Professional), 2022.
+
+## Selected projects
+
+<!-- PROJECTS:START -->
+| Project | What it shows | Stack |
+|---|---|---|
+| [FlairsTechTask](https://github.com/momagdinayel/FlairsTechTask) | Cucumber BDD suite for a web HR system. Selenium, Allure reports, GitHub Actions CI. | Java · Selenium · Cucumber · Allure |
+| [PlaywrightAmazonTask](https://github.com/momagdinayel/PlaywrightAmazonTask) | Playwright framework with TestNG and ExtentReports, page objects and a headless CI mode. | Java · Playwright · TestNG |
+| [FWD_E-Commerce-Automation_Project](https://github.com/momagdinayel/FWD_E-Commerce-Automation_Project) | End-to-end e-commerce suite with Page Object Model, Cucumber BDD and detailed execution reports. | Java · Selenium · Cucumber · Maven |
+| [FWD_API-Automation_Project](https://github.com/momagdinayel/FWD_API-Automation_Project) | Postman collections that test a REST backend, run in CI with newman and an HTML report. | Postman · newman · GitHub Actions |
+| [Z2Data_Task](https://github.com/momagdinayel/Z2Data_Task) | Web automation (checkboxes, dynamic XPath, file upload and download) plus an API task. | Java · Selenium · Cucumber · Postman |
+| [Guru99Task](https://github.com/momagdinayel/Guru99Task) | Banking demo suite: login and customer creation flows with alert handling and ExtentReports. | Java · Selenium · Cucumber |
+| [RobotDemo](https://github.com/momagdinayel/RobotDemo) | Robot Framework web tests with SeleniumLibrary, dry-run validated in CI. | Robot Framework · Selenium |
+| [FWD_Sales-Invoice_Project](https://github.com/momagdinayel/FWD_Sales-Invoice_Project) | Java Swing desktop app that creates, edits and saves sales invoices to CSV. | Java · Swing · Ant |
+<!-- PROJECTS:END -->
 
 ## Recently updated
 
@@ -86,9 +107,10 @@ Udacity / MCIT: Back-end & Mobile Testing Nanodegree (Advanced) and Front-end & 
 |---|---|---|---|
 | [nexus](https://github.com/momagdinayel/nexus) | NEXUS: personal workspace scanner and safe archiver | Rust | 2026-12-02 |
 | [KatalonMobileWithCucumber](https://github.com/momagdinayel/KatalonMobileWithCucumber) | This is a task using Katalon Studio for Mobile automation integrating with Cucumber | Groovy | 2025-01-18 |
-| [Jumia-Automation-](https://github.com/momagdinayel/Jumia-Automation-) | Java with Selenium Automation  | — | 2024-04-28 |
+| [Jumia-Automation-](https://github.com/momagdinayel/Jumia-Automation-) | Java with Selenium Automation | — | 2024-04-28 |
 | [RobotFramework_MobileAutomation_Project](https://github.com/momagdinayel/RobotFramework_MobileAutomation_Project) | Automation Task for a certain scenarios on Jumia website | HTML | 2024-04-28 |
-| [FlairsTechTask](https://github.com/momagdinayel/FlairsTechTask) | Cucumber & Selenium Task on Orange RM  | Java | 2024-04-14 |
+| [FlairsTechTask](https://github.com/momagdinayel/FlairsTechTask) | Cucumber & Selenium Task on Orange RM | Java | 2024-04-14 |
+| [PlaywrightAmazonTask](https://github.com/momagdinayel/PlaywrightAmazonTask) | Automate Login and Add to Cart Scenarios | Java | 2024-02-05 |
 
 _Last refreshed: 2026-12-22_
 <!-- RECENT:END -->

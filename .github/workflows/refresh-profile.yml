@@ -2,8 +2,13 @@ name: Refresh profile
 
 on:
   schedule:
-    - cron: "0 6 * * 1"   # every Monday 06:00 UTC
+    - cron: "0 6 * * *"   # every day 06:00 UTC
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - projects.json
+      - scripts/refresh_profile.py
 
 permissions:
   contents: write
@@ -12,41 +17,16 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - name: Build recently updated list
+      - name: Rebuild the dynamic blocks
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          gh api "users/momagdinayel/repos?sort=updated&per_page=6&type=owner" \
-            --jq '.[] | select(.name != "momagdinayel") |
-              "| [\(.name)](\(.html_url)) | \(.description // "—") | \(.language // "—") | \(.updated_at[0:10]) |"' \
-            > recent.md
-          {
-            echo "| Repository | What it is | Language | Updated |"
-            echo "|---|---|---|---|"
-            cat recent.md
-            echo ""
-            echo "_Last refreshed: $(date -u +%Y-%m-%d)_"
-          } > block.md
-
-      - name: Replace block in README
-        run: |
-          python3 - <<'PY'
-          import re, pathlib
-          p = pathlib.Path("README.md")
-          text = p.read_text(encoding="utf-8")
-          block = pathlib.Path("block.md").read_text(encoding="utf-8")
-          new = re.sub(
-              r"<!-- RECENT:START -->.*?<!-- RECENT:END -->",
-              "<!-- RECENT:START -->\n" + block + "<!-- RECENT:END -->",
-              text, flags=re.S)
-          p.write_text(new, encoding="utf-8")
-          PY
+        run: python3 scripts/refresh_profile.py
 
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git diff --cached --quiet || (git commit -m "Refresh recently updated repos" && git push)
+          git diff --cached --quiet || (git commit -m "Refresh dynamic profile blocks" && git push)

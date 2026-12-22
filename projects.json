@@ -1,0 +1,42 @@
+[
+  {
+    "id": 786505499,
+    "summary": "Cucumber BDD suite for a web HR system. Selenium, Allure reports, GitHub Actions CI.",
+    "stack": "Java · Selenium · Cucumber · Allure"
+  },
+  {
+    "id": 753039721,
+    "summary": "Playwright framework with TestNG and ExtentReports, page objects and a headless CI mode.",
+    "stack": "Java · Playwright · TestNG"
+  },
+  {
+    "id": 501852128,
+    "summary": "End-to-end e-commerce suite with Page Object Model, Cucumber BDD and detailed execution reports.",
+    "stack": "Java · Selenium · Cucumber · Maven"
+  },
+  {
+    "id": 536090250,
+    "summary": "Postman collections that test a REST backend, run in CI with newman and an HTML report.",
+    "stack": "Postman · newman · GitHub Actions"
+  },
+  {
+    "id": 517534320,
+    "summary": "Web automation (checkboxes, dynamic XPath, file upload and download) plus an API task.",
+    "stack": "Java · Selenium · Cucumber · Postman"
+  },
+  {
+    "id": 571328891,
+    "summary": "Banking demo suite: login and customer creation flows with alert handling and ExtentReports.",
+    "stack": "Java · Selenium · Cucumber"
+  },
+  {
+    "id": 619890525,
+    "summary": "Robot Framework web tests with SeleniumLibrary, dry-run validated in CI.",
+    "stack": "Robot Framework · Selenium"
+  },
+  {
+    "id": 496189817,
+    "summary": "Java Swing desktop app that creates, edits and saves sales invoices to CSV.",
+    "stack": "Java · Swing · Ant"
+  }
+]
