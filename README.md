@@ -14,7 +14,7 @@
 
 ## About
 
-Senior QA Automation Engineer (SDET) based in Cairo, Egypt, with 5+ years of experience testing web, mobile, API, SAP and data-intensive systems. I build automation frameworks, validate large data migrations, and lead a small QA team.
+Senior QA Automation Engineer (SDET) based in Cairo, Egypt, with 5+ years of experience testing web, mobile, API, SAP and data-intensive systems. I build automation frameworks, validate large data migrations, and lead a small QA team. My focus is API, web, mobile and data testing, with AI-driven test automation.
 
 I use AI agents, agent skills and MCP servers in daily QA work. Tasks that used to take about 3 days now take 2 hours or less.
 
@@ -63,12 +63,16 @@ I use AI agents, agent skills and MCP servers in daily QA work. Tasks that used 
 - At Dsquares, cut mobile test execution time by 40% and raised test coverage by 25%.
 - Lead and mentor a team of 2 QA engineers.
 
+**Projects:** [E-Commerce Automation](https://github.com/momagdinayel/FWD_E-Commerce-Automation_Project) (Selenium, Cucumber, Page Object Model, Maven) · [Sales Invoice Generator](https://github.com/momagdinayel/FWD_Sales-Invoice_Project) (Java desktop app) · [API Automation](https://github.com/momagdinayel/FWD_API-Automation_Project) (Postman and newman) · [Orange HRM Cucumber suite](https://github.com/momagdinayel/FlairsTechTask) (Selenium, Allure, GitHub Actions)
+
 ## Certifications
 
-- ISTQB Certified Tester Foundation Level (CTFL v4.0), ESTB
+- ISTQB Certified Tester Foundation Level (CTFL v4.0), ESTB (Sep 2026)
 - IBM Quality Engineering Foundations, IBM Quality in Practice (2026)
 - IBM Generative & Agentic AI Foundation (2025)
 - Microsoft Gen AI, Copilot Mega Event (2025)
+- Udemy: The Complete Software Testing Bootcamp (2022, 2023), Postman API Testing from Scratch (2023), API Crash Course (2023), OWASP Top 10 Web Application Security (2023), Security Awareness Training (2023)
+- Udacity: Back-end Testing (2022), Front-end Testing (2022)
 
 ## Education
 
