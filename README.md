@@ -75,6 +75,11 @@ I use AI agents, agent skills and MCP servers in daily QA work. Tasks that used 
 Bachelor's in Information Systems, Benha University (2016–2020).
 Udacity / MCIT: Back-end & Mobile Testing Nanodegree (Advanced) and Front-end & Performance Testing Nanodegree (Professional), 2022.
 
+## Recently updated
+
+<!-- RECENT:START -->
+<!-- RECENT:END -->
+
 ## GitHub stats
 
 <div align="center">
