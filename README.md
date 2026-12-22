@@ -19,7 +19,7 @@
 
 Senior test automation engineer (SDET) who designs and ships automation frameworks for API, web, mobile, SAP and data-intensive systems, and who leads a small QA team.
 
-What sets my work apart is the **professional use of AI in quality engineering**. I use AI agents, agent skills and MCP servers (Claude Code, OpenAI Codex, Playwright MCP) as part of a disciplined engineering workflow: they draft and review test designs, generate and repair automation, analyse failures and reconcile data, while I own the standards, the validation and the result. Work that used to take about 3 days now takes 2 hours or less, with the same review rigor.
+What sets my work apart is the **professional use of AI in quality engineering**. I use AI agents, agent skills and MCP servers (Claude Code, OpenAI Codex, Playwright MCP) as part of a disciplined engineering workflow: they draft and review test designs, generate and repair automation, analyse failures and reconcile data, while I own the standards, the validation and the result. This lets me deliver automation faster and at a higher standard, with every result reviewed before it ships.
 
 ## AI-driven quality engineering
 
