@@ -80,11 +80,11 @@ Udacity / MCIT: Back-end & Mobile Testing Nanodegree (Advanced) and Front-end & 
 <!-- RECENT:START -->
 | Repository | What it is | Language | Updated |
 |---|---|---|---|
-| [life-tracker](https://github.com/momagdinayel/life-tracker) | Personal reminders tracker: car maintenance, IDs, health, home (single HTML page, EN/AR) | HTML | 2026-12-16 |
 | [nexus](https://github.com/momagdinayel/nexus) | NEXUS: personal workspace scanner and safe archiver | Rust | 2026-12-02 |
 | [KatalonMobileWithCucumber](https://github.com/momagdinayel/KatalonMobileWithCucumber) | This is a task using Katalon Studio for Mobile automation integrating with Cucumber | Groovy | 2025-01-18 |
 | [Jumia-Automation-](https://github.com/momagdinayel/Jumia-Automation-) | Java with Selenium Automation  | — | 2024-04-28 |
 | [RobotFramework_MobileAutomation_Project](https://github.com/momagdinayel/RobotFramework_MobileAutomation_Project) | Automation Task for a certain scenarios on Jumia website | HTML | 2024-04-28 |
+| [FlairsTechTask](https://github.com/momagdinayel/FlairsTechTask) | Cucumber & Selenium Task on Orange RM  | Java | 2024-04-14 |
 
 _Last refreshed: 2026-12-22_
 <!-- RECENT:END -->
