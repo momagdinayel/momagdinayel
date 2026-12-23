@@ -108,14 +108,14 @@ Udacity / MCIT: Back-end & Mobile Testing Nanodegree (Advanced) and Front-end & 
 <!-- RECENT:START -->
 | Repository | What it is | Language | Updated |
 |---|---|---|---|
-| [nexus](https://github.com/momagdinayel/nexus) | NEXUS: personal workspace scanner and safe archiver | Rust | 2026-12-02 |
-| [KatalonMobileWithCucumber](https://github.com/momagdinayel/KatalonMobileWithCucumber) | This is a task using Katalon Studio for Mobile automation integrating with Cucumber | Groovy | 2025-01-18 |
-| [Jumia-Automation-](https://github.com/momagdinayel/Jumia-Automation-) | Java with Selenium Automation | — | 2024-04-28 |
-| [RobotFramework_MobileAutomation_Project](https://github.com/momagdinayel/RobotFramework_MobileAutomation_Project) | Automation Task for a certain scenarios on Jumia website | HTML | 2024-04-28 |
-| [FlairsTechTask](https://github.com/momagdinayel/FlairsTechTask) | Cucumber & Selenium Task on Orange RM | Java | 2024-04-14 |
-| [PlaywrightAmazonTask](https://github.com/momagdinayel/PlaywrightAmazonTask) | Automate Login and Add to Cart Scenarios | Java | 2024-02-05 |
+| [Z2Data_Task](https://github.com/momagdinayel/Z2Data_Task) | Automation task using Selenium WebDriver to automate specified test cases and API task with Postman | Java | 2026-12-22 |
+| [VS_Task](https://github.com/momagdinayel/VS_Task) | Automation task using Selenium WebDriver and API automation test also test UI and Backend | Java | 2026-12-22 |
+| [RobotFramework_MobileAutomation_Project](https://github.com/momagdinayel/RobotFramework_MobileAutomation_Project) | Automation Task for a certain scenarios on Jumia website | RobotFramework | 2026-12-22 |
+| [RobotDemo](https://github.com/momagdinayel/RobotDemo) | — | RobotFramework | 2026-12-22 |
+| [Guru99Task](https://github.com/momagdinayel/Guru99Task) | Automation Task on Guru99 | Java | 2026-12-22 |
+| [FWD_E-Commerce-Automation_Project](https://github.com/momagdinayel/FWD_E-Commerce-Automation_Project) | Automate and generate a professional report using Maven tool, Selenium WebDriver by Java | Java | 2026-12-22 |
 
-_Last refreshed: 2026-12-22_
+_Last refreshed: 2026-12-23_
 <!-- RECENT:END -->
 
 ## GitHub stats
